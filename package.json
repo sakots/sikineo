@@ -8,6 +8,7 @@
     "dist",
     "public",
     "docs/plugin-loading.md",
+    "docs/usage.md",
     "docs/neo-drawing.md",
     "docs/image-attachment.md",
     "changelog.md"
